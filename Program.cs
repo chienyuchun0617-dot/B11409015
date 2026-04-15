@@ -1,1 +1,1 @@
-﻿Console.WriteLine("Hello, Chien!");
+﻿Console.WriteLine("Hello, NTUST!");
