@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("testfolder")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4df478912124cc9c594979b8e0c717757381a010")]
 [assembly: System.Reflection.AssemblyProductAttribute("testfolder")]
 [assembly: System.Reflection.AssemblyTitleAttribute("testfolder")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
